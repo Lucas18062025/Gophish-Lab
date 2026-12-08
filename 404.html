@@ -139,7 +139,7 @@
       <h1>Recurso no encontrado</h1>
       <p>La ruta o archivo solicitado no existe en este servidor o fue protegido del acceso público en el laboratorio.</p>
       <div class="terminal-box" aria-hidden="true">
-        <div><span style="color:var(--green)">kali@kali</span>:~$ curl -I https://gophishlab.lucaslean1806.workers.dev<span id="req-path"></span></div>
+        <div><span style="color:var(--green)">kali@kali</span>:~$ curl -I https://gophishlab.lucaslean1806.workers.dev</div>
         <div class="err">HTTP/2 404 Not Found</div>
         <div>x-content-type-options: nosniff</div>
         <div>status: isolated_lab_boundary</div>
@@ -150,13 +150,5 @@
       </div>
     </div>
   </main>
-  <script>
-    (function(){
-      var p = document.getElementById('req-path');
-      if (p && window.location.pathname) {
-        p.textContent = window.location.pathname;
-      }
-    })();
-  </script>
 </body>
 </html>
