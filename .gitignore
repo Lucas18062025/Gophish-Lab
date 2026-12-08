@@ -172,3 +172,18 @@ yarn-error.log*
 .cache/
 tmp/
 temp/
+
+# ---------------------------------------------------------------------------
+# CAPTURAS ORIGINALES DEL LABORATORIO (2026)
+# Se conservan solo en local (captures/originals-pre-2026/). En Git y en el
+# sitio circulan únicamente las derivadas recortadas/enmascaradas de
+# screenshots/redesign/. Nunca re-agregar los originales sin revisar.
+# ---------------------------------------------------------------------------
+screenshots/01-gophish-dashboard.png
+screenshots/01-gophish-dashboard.webp
+screenshots/02-email-template-editor.png
+screenshots/02-email-template-editor.webp
+screenshots/03-mailpit-email-rendered.png
+screenshots/04-landing-page-login.png
+screenshots/07-credentials-captured.png
+screenshots/07-credentials-captured.webp
