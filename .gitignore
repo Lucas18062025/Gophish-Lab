@@ -176,7 +176,7 @@ temp/
 # ---------------------------------------------------------------------------
 # CAPTURAS ORIGINALES DEL LABORATORIO (2026)
 # Se conservan solo en local (captures/originals-pre-2026/). En Git y en el
-# sitio circulan únicamente las derivadas recortadas/enmascaradas de
+# sitio circulan únicamente las derivadas recortadas de
 # screenshots/redesign/. Nunca re-agregar los originales sin revisar.
 # ---------------------------------------------------------------------------
 screenshots/01-gophish-dashboard.png

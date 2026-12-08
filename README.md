@@ -45,7 +45,7 @@ Gophish-Lab/
 ├── worker.js                # Headers de seguridad + CSP + 404 personalizada
 ├── wrangler.toml            # Deploy Cloudflare Workers
 ├── screenshots/
-│   └── redesign/            # Derivadas publicadas: recortadas y con valores sensibles enmascarados
+│   └── redesign/            # Derivadas publicadas: recortadas al panel de la herramienta
 ├── report/                  # Informe de hallazgos (agregados, sin PII)
 ├── templates/               # Email template (starter Acme, marca ficticia)
 ├── campaign/                # Runbook de campaña reutilizable
@@ -53,7 +53,7 @@ Gophish-Lab/
 └── README.md
 ```
 
-> 📝 Las capturas originales del laboratorio se conservan en un archivo local, fuera de Git y del despliegue. En este repositorio solo circulan las versiones derivadas de `screenshots/redesign/`, recortadas al panel de la herramienta y con identidad y valores enmascarados.
+> 📝 Las capturas originales del laboratorio se conservan en un archivo local, fuera de Git y del despliegue. En este repositorio solo circulan las versiones derivadas de `screenshots/redesign/`, recortadas al panel de la herramienta.
 
 ---
 
@@ -62,7 +62,7 @@ Gophish-Lab/
 ### Correo simulado renderizado en Mailpit
 
 ![Email simulado en Mailpit](screenshots/redesign/03-mailpit-email-rendered.png)
-> Comunicación imitada dentro del laboratorio (saludo personalizado enmascarado), verificada en Mailpit local. El remitente del escenario es ficticio (`@empresa-ficticia.com`).
+> Comunicación imitada dentro del laboratorio (saludo personalizado de la cuenta de prueba), verificada en Mailpit local. El remitente del escenario es ficticio (`@empresa-ficticia.com`).
 
 ### Plantillas en GoPhish
 
@@ -86,7 +86,7 @@ Gophish-Lab/
 ### Timeline forense
 
 ![Timeline forense](screenshots/redesign/07-credentials-captured.png)
-> Secuencia completa con horarios. La identidad, el correo, el identificador del resultado y los **valores** de los parámetros están enmascarados: GoPhish registró los parámetros `username` y `password` de la cuenta de prueba, pero sus valores no se publican.
+> Secuencia completa con horarios. GoPhish registró los parámetros `username` y `password` enviados a la landing simulada de la cuenta de prueba sintética.
 
 | Evento | Timestamp | Delta |
 |---|---|---|

@@ -550,7 +550,7 @@
           <li>Kali · GoPhish · Mailpit</li>
           <li>Entorno aislado</li>
           <li>Cuentas sintéticas</li>
-          <li>Valores sensibles enmascarados</li>
+          <li>Datos sintéticos de laboratorio</li>
         </ul>
       </div>
 
@@ -613,7 +613,7 @@
           <button type="button" class="shot" data-lightbox="0" aria-haspopup="dialog" aria-label="Ampliar correo simulado renderizado en Mailpit">
             <picture>
               <source srcset="screenshots/redesign/03-mailpit-email-rendered.webp" type="image/webp">
-              <img src="screenshots/redesign/03-mailpit-email-rendered.png" alt="Correo simulado renderizado en Mailpit, con encabezado de marca imitada, saludo personalizado enmascarado y botón de acción" width="907" height="635" loading="lazy">
+              <img src="screenshots/redesign/03-mailpit-email-rendered.png" alt="Correo simulado renderizado en Mailpit, con encabezado de marca imitada, saludo personalizado y botón de acción" width="907" height="635" loading="lazy">
             </picture>
             <span class="shot-cap"><b>Correo en Mailpit</b> la comunicación imitada, tal como llega al cliente <span class="zoom" aria-hidden="true">⤢ ampliar</span></span>
           </button>
@@ -650,9 +650,9 @@
         <button type="button" class="shot" data-lightbox="3" aria-haspopup="dialog" aria-label="Ampliar timeline forense de la campaña en GoPhish">
           <picture>
             <source srcset="screenshots/redesign/07-credentials-captured.webp" type="image/webp">
-            <img src="screenshots/redesign/07-credentials-captured.png" alt="Timeline forense de GoPhish con los eventos Campaign Created, Email Sent, Email Opened, Clicked Link y Submitted Data; la identidad y los valores de los parámetros están enmascarados" width="1200" height="655" loading="lazy">
+            <img src="screenshots/redesign/07-credentials-captured.png" alt="Timeline forense de GoPhish con los eventos Campaign Created, Email Sent, Email Opened, Clicked Link y Submitted Data" width="1200" height="655" loading="lazy">
           </picture>
-          <span class="shot-cap"><b>Timeline forense</b> secuencia completa con horarios; identidad y valores enmascarados <span class="zoom" aria-hidden="true">⤢ ampliar</span></span>
+          <span class="shot-cap"><b>Timeline forense</b> secuencia completa con horarios <span class="zoom" aria-hidden="true">⤢ ampliar</span></span>
         </button>
 
         <aside class="case-box" aria-labelledby="h-condiciones">
@@ -661,13 +661,13 @@
             <li><b>1 campaña</b> de laboratorio (“Viernes 12”, registros del 12/06/2026).</li>
             <li><b>1 destinatario de prueba (n=1)</b>: cuenta sintética, sin personas reales.</li>
             <li><b>Entorno:</b> Kali Linux + GoPhish + Mailpit en VirtualBox, red local del laboratorio.</li>
-            <li><b>Datos publicados:</b> identidad, correo, identificador del resultado y valores de parámetros enmascarados.</li>
+            <li><b>Datos publicados:</b> los de la cuenta sintética de prueba, tal como los registró GoPhish.</li>
             <li><b>User-Agent informado:</b> Linux x86_64 · Firefox 140.0 — información declarada por el navegador, no una identificación concluyente del dispositivo.</li>
           </ul>
         </aside>
       </div>
 
-      <p class="section-note">En “Submitted Data”, GoPhish muestra los parámetros que la landing simulada recibió (<code>username</code> y <code>password</code> de la cuenta de prueba). Sus valores están enmascarados en esta publicación: la evidencia demuestra el registro, no necesita exhibirlos.</p>
+      <p class="section-note">En “Submitted Data”, GoPhish muestra los parámetros que la landing simulada recibió: <code>username</code> y <code>password</code> de la cuenta de prueba sintética.</p>
     </div>
   </section>
 
@@ -722,7 +722,7 @@
         </li>
         <li class="tl-row d">
           <span class="tl-dot" aria-hidden="true"></span>
-          <span class="tl-main"><span class="tl-event">Submitted Data</span><br><span class="tl-note">la landing recibió los parámetros <span style="font-family: var(--font-data);">username</span> y <span style="font-family: var(--font-data);">password</span> de prueba (valores enmascarados)</span></span>
+          <span class="tl-main"><span class="tl-event">Submitted Data</span><br><span class="tl-note">la landing recibió los parámetros <span style="font-family: var(--font-data);">username</span> y <span style="font-family: var(--font-data);">password</span> de prueba (cuenta sintética)</span></span>
           <span class="tl-read">En un escenario real, ese registro es el punto donde una credencial queda expuesta a quien opera la landing.</span>
           <span class="tl-side"><span class="tl-time">7:20:55 pm</span><span class="tl-delta hot">+3m 06s</span></span>
         </li>
@@ -863,7 +863,7 @@
       <a href="#contacto">Contacto</a>
     </div>
     <p class="foot-note"><b>Lucas Villagra</b> — Cybersecurity Analyst &amp; Ethical Hacker · Tucumán, Argentina<br>
-    Escenarios simulados con fines educativos y demostrativos, sin afiliación con las marcas imitadas. Las capturas derivan de la campaña de laboratorio original, con identidad y valores sensibles enmascarados. La demo pública no captura datos.</p>
+    Escenarios simulados con fines educativos y demostrativos, sin afiliación con las marcas imitadas. Las capturas derivan de la campaña de laboratorio original y muestran datos sintéticos de prueba. La demo pública no captura datos.</p>
   </div>
 </footer>
 
@@ -881,6 +881,6 @@
   </div>
 </dialog>
 
-<script src="/app.js?v=gophish2026"></script>
+<script src="/app.js?v=gophish2026b"></script>
 </body>
 </html>

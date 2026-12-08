@@ -11,8 +11,8 @@
     {
       png: 'screenshots/redesign/03-mailpit-email-rendered.png',
       webp: 'screenshots/redesign/03-mailpit-email-rendered.webp',
-      cap: 'Correo simulado en Mailpit — comunicación imitada del laboratorio (saludo enmascarado)',
-      alt: 'Correo simulado renderizado en Mailpit, con encabezado de marca imitada y botón de acción; el saludo personalizado está enmascarado'
+      cap: 'Correo simulado en Mailpit — comunicación imitada del laboratorio, con saludo personalizado',
+      alt: 'Correo simulado renderizado en Mailpit, con encabezado de marca imitada, saludo personalizado y botón de acción'
     },
     {
       png: 'screenshots/redesign/02-email-template-editor.png',
@@ -29,8 +29,8 @@
     {
       png: 'screenshots/redesign/07-credentials-captured.png',
       webp: 'screenshots/redesign/07-credentials-captured.webp',
-      cap: 'Timeline forense — eventos registrados con horarios; identidad y valores de parámetros enmascarados',
-      alt: 'Timeline forense de GoPhish con los eventos Campaign Created, Email Sent, Email Opened, Clicked Link y Submitted Data; identidad y valores enmascarados'
+      cap: 'Timeline forense — eventos registrados con horarios de la cuenta de prueba',
+      alt: 'Timeline forense de GoPhish con los eventos Campaign Created, Email Sent, Email Opened, Clicked Link y Submitted Data'
     },
     {
       png: 'screenshots/redesign/01-gophish-dashboard.png',
