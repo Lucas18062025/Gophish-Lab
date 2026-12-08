@@ -9,22 +9,34 @@
   /* ---------- Lightbox accesible: <dialog> nativo + teclado ---------- */
   var shots = [
     {
-      png: 'screenshots/01-gophish-dashboard.png',
-      webp: 'screenshots/01-gophish-dashboard.webp',
-      cap: 'Dashboard GoPhish — métricas en tiempo real de la campaña "Viernes 12"',
-      alt: 'Dashboard de GoPhish con métricas en tiempo real de la campaña Viernes 12'
+      png: 'screenshots/redesign/03-mailpit-email-rendered.png',
+      webp: 'screenshots/redesign/03-mailpit-email-rendered.webp',
+      cap: 'Correo simulado en Mailpit — comunicación imitada del laboratorio (saludo enmascarado)',
+      alt: 'Correo simulado renderizado en Mailpit, con encabezado de marca imitada y botón de acción; el saludo personalizado está enmascarado'
     },
     {
-      png: 'screenshots/02-email-template-editor.png',
-      webp: 'screenshots/02-email-template-editor.webp',
-      cap: 'Editor de Email Template — HTML puro con variables GoPhish ({{.FirstName}}, {{.URL}})',
-      alt: 'Editor de plantilla de email HTML en GoPhish'
+      png: 'screenshots/redesign/02-email-template-editor.png',
+      webp: 'screenshots/redesign/02-email-template-editor.webp',
+      cap: 'Plantillas en GoPhish — HTML con variables de personalización ({{.FirstName}}, {{.URL}})',
+      alt: 'Lista de plantillas de correo en GoPhish, con la plantilla creada para la simulación'
     },
     {
-      png: 'screenshots/07-credentials-captured.png',
-      webp: 'screenshots/07-credentials-captured.webp',
-      cap: 'Timeline forense — vista de detalle con parámetros capturados: usuario y contraseña',
-      alt: 'Timeline forense y credenciales capturadas en GoPhish'
+      png: 'screenshots/redesign/04-landing-page-login.png',
+      webp: 'screenshots/redesign/04-landing-page-login.webp',
+      cap: 'Landing del laboratorio — configuración interna de GoPhish (la demo pública no captura datos)',
+      alt: 'Configuración de la landing page del laboratorio en GoPhish, con las opciones de captura del entorno aislado'
+    },
+    {
+      png: 'screenshots/redesign/07-credentials-captured.png',
+      webp: 'screenshots/redesign/07-credentials-captured.webp',
+      cap: 'Timeline forense — eventos registrados con horarios; identidad y valores de parámetros enmascarados',
+      alt: 'Timeline forense de GoPhish con los eventos Campaign Created, Email Sent, Email Opened, Clicked Link y Submitted Data; identidad y valores enmascarados'
+    },
+    {
+      png: 'screenshots/redesign/01-gophish-dashboard.png',
+      webp: 'screenshots/redesign/01-gophish-dashboard.webp',
+      cap: 'Dashboard GoPhish — resultados registrados de la campaña de laboratorio (n=1)',
+      alt: 'Dashboard de GoPhish con los resultados registrados de la campaña de laboratorio: un envío, una apertura registrada, un clic registrado, un envío de datos y cero reportes'
     }
   ];
 

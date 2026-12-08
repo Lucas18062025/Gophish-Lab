@@ -9,10 +9,18 @@ LICENSE
 _headers
 captures/
 # Docs internas del lab: visibles en GitHub, no se sirven en el sitio.
-# index.html solo usa screenshots/01, 02 y 07 (png y webp).
+# El sitio usa únicamente las derivadas de screenshots/redesign/.
 campaign/
 config/
 report/
 templates/
+# Capturas originales del laboratorio: conservadas en local, nunca se sirven.
+# Solo se publican las versiones derivadas en screenshots/redesign/.
+screenshots/01-gophish-dashboard.png
+screenshots/01-gophish-dashboard.webp
+screenshots/02-email-template-editor.png
+screenshots/02-email-template-editor.webp
 screenshots/03-mailpit-email-rendered.png
 screenshots/04-landing-page-login.png
+screenshots/07-credentials-captured.png
+screenshots/07-credentials-captured.webp
