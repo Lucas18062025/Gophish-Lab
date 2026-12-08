@@ -9,32 +9,32 @@
   /* ---------- Lightbox accesible: <dialog> nativo + teclado ---------- */
   var shots = [
     {
-      png: 'screenshots/redesign/03-mailpit-email-rendered.png',
-      webp: 'screenshots/redesign/03-mailpit-email-rendered.webp',
+      png: 'screenshots/redesign/03-mailpit-email-rendered.png?v=2',
+      webp: 'screenshots/redesign/03-mailpit-email-rendered.webp?v=2',
       cap: 'Correo simulado en Mailpit — comunicación imitada del laboratorio, con saludo personalizado',
       alt: 'Correo simulado renderizado en Mailpit, con encabezado de marca imitada, saludo personalizado y botón de acción'
     },
     {
-      png: 'screenshots/redesign/02-email-template-editor.png',
-      webp: 'screenshots/redesign/02-email-template-editor.webp',
+      png: 'screenshots/redesign/02-email-template-editor.png?v=2',
+      webp: 'screenshots/redesign/02-email-template-editor.webp?v=2',
       cap: 'Plantillas en GoPhish — HTML con variables de personalización ({{.FirstName}}, {{.URL}})',
       alt: 'Lista de plantillas de correo en GoPhish, con la plantilla creada para la simulación'
     },
     {
-      png: 'screenshots/redesign/04-landing-page-login.png',
-      webp: 'screenshots/redesign/04-landing-page-login.webp',
+      png: 'screenshots/redesign/04-landing-page-login.png?v=2',
+      webp: 'screenshots/redesign/04-landing-page-login.webp?v=2',
       cap: 'Landing del laboratorio — configuración interna de GoPhish (la demo pública no captura datos)',
       alt: 'Configuración de la landing page del laboratorio en GoPhish, con las opciones de captura del entorno aislado'
     },
     {
-      png: 'screenshots/redesign/07-credentials-captured.png',
-      webp: 'screenshots/redesign/07-credentials-captured.webp',
+      png: 'screenshots/redesign/07-credentials-captured.png?v=2',
+      webp: 'screenshots/redesign/07-credentials-captured.webp?v=2',
       cap: 'Timeline forense — eventos registrados con horarios de la cuenta de prueba',
       alt: 'Timeline forense de GoPhish con los eventos Campaign Created, Email Sent, Email Opened, Clicked Link y Submitted Data'
     },
     {
-      png: 'screenshots/redesign/01-gophish-dashboard.png',
-      webp: 'screenshots/redesign/01-gophish-dashboard.webp',
+      png: 'screenshots/redesign/01-gophish-dashboard.png?v=2',
+      webp: 'screenshots/redesign/01-gophish-dashboard.webp?v=2',
       cap: 'Dashboard GoPhish — resultados registrados de la campaña de laboratorio (n=1)',
       alt: 'Dashboard de GoPhish con los resultados registrados de la campaña de laboratorio: un envío, una apertura registrada, un clic registrado, un envío de datos y cero reportes'
     }
